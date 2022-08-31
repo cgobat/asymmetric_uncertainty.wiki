@@ -1,0 +1,6 @@
+- [Supporting material & further reading](../blob/main/supporting_matl.md)
+- [Jupyter/IPython notebook with usage examples](../blob/main/example.ipynb)
+- [Possibilities for handling upper & lower limits](../blob/main/limits.md)
+- [Source repository](https://github.com/cgobat/asymmetric_uncertainty/)
+- ASCL ID: [ascl:2208.005](https://ascl.net/2208.005)
+- ADS bibcode: [2022ascl.soft08005G](https://ui.adsabs.harvard.edu/abs/2022ascl.soft08005G/abstract)
