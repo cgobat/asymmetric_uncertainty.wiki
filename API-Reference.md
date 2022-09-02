@@ -22,6 +22,14 @@ Class for representing and handling propagation of asymmetric uncertainties assu
 
 `minus` : *numeric*<br/>The negative error on the value
 
+`maximum` : *numeric*<br/>The negative error on the value
+
+`minimum` : *numeric*<br/>The negative error on the value
+
+`sign` : 1 *or* -1<br/>1 if `value` is positive or 0, -1 if `value` is negative
+
+`is_symmetric` : *bool*<br/>`True` if `plus` and `minus` are equal. `False` otherwise.
+
 ### Methods
 
 #### asymmetric_uncertainty.a_u.items
