@@ -11,12 +11,6 @@ git clone https://github.com/cgobat/asymmetric_uncertainty
 cd asymmetric_uncertainty
 pip install .
 ```
-or
-```shell
-git clone https://github.com/cgobat/asymmetric_uncertainty
-cd asymmetric_uncertainty
-python setup.py install
-```
 
 ## Basic usage
 
